@@ -1,0 +1,7 @@
+{
+  "name": "Karnataka Temple Route Planner",
+  "description": "An innovative chatbot that suggests temple tourism routes in Karnataka, providing brief overviews with images and detailed explanations in an interactive chat.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
